@@ -1,0 +1,167 @@
+.container{
+    padding: 10px;
+}
+
+.title{
+    font-size: 50px;
+    font-weight: 700;
+    color:rgba(113, 129, 255, 0.811);
+    letter-spacing: 1px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.top-section{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    border: solid 2px rgba(113, 129, 255, 0.811) ;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.top-section .links{
+    display:flex;
+    gap: 10px;
+}
+
+.top-section .links a{
+    background-color: rgba(255, 77, 64, 0.952);
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 5px;
+    color: white;
+}
+
+.top-section .links #inv{
+    background-color: rgba(113, 129, 255, 0.811);
+}
+
+.top-section .links a:hover{
+    opacity: .8;
+}
+
+.top-section .links a:active{
+    opacity: 1;
+}
+
+.top-section .name{
+    font-size: 20px;
+    background-color: rgba(113, 129, 255, 0.811);
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+}
+
+.posandreceipt{
+    display: flex;
+    margin-top: 40px;
+    gap: 20px;
+    height: 300px;
+}
+
+.pos{
+    border: solid 2px rgba(113, 129, 255, 0.811) ;
+    padding: 10px;
+    border-radius: 5px;
+    width: 40%;
+   
+}
+
+.pos form{
+    display: flex;
+    flex-direction: column;
+}
+
+.pos form label{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.pos input{
+    margin-bottom: 5px;
+    padding: 8px;
+    border-radius: 5px;
+    outline: none;
+    border: solid 2px;
+    border-color:rgba(113, 129, 255, 0.811) ;
+}
+
+.pos input[type="submit"]{
+    background-color: rgba(113, 129, 255, 0.811);
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+    font-size: 17px;
+    width: 150px;
+    margin: 0 auto;
+    border: none;
+    margin-top: 10px;
+}
+
+.pos input[type="submit"]:hover{
+    opacity: .8;
+}
+
+.pos input[type="submit"]:active{
+    opacity: 1;
+}
+
+.receipt{
+    border: solid 2px rgba(113, 129, 255, 0.811);
+    border-style: dotted;
+    border-radius: 5px;
+    padding: 10px;
+    flex: 1;
+    position: relative;
+}
+
+.receipt button{
+    position: absolute;
+    bottom: 5px;
+    background-color: rgb(10, 211, 10);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    padding: 5px;
+    width: 200px;
+    left: 50%;
+    font-size: 17px;
+    transform: translateX(-50%);
+}
+
+.receipt button:hover{
+    cursor: pointer;
+    opacity: .8;
+}
+.receipt button:active{
+    cursor: pointer;
+    opacity: 1;
+}
+
+.cont{
+    height:240px;
+    width: 100%;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.data{
+    background-color: rgba(0, 0, 0, 0.097);
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.total{
+    background-color: rgba(0, 0, 0, 0.097);
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    border-radius: 5px;
+}
+
